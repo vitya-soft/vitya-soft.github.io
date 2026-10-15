@@ -32,3 +32,18 @@ largest box it needs — width for anything sitting in a horizontal row,
 height for everything else. Switching languages therefore never moves the
 layout. The measurement is repeated after the webfonts settle and after a
 viewport resize.
+
+## HOME App Store information pages
+
+- `/home/` — verified product summary and marketing URL.
+- `/home/support.html` — support contact and account help.
+- `/home/privacy.html` — privacy policy and account deletion information.
+
+These pages support English and Hungarian through the shared language engine.
+Legal copy uses unchanged English as the Pirate English fallback to avoid
+altering its meaning. They use local assets and no third-party scripts.
+
+The 2026-10-15 policy names netcup (operator-confirmed), describes the actual
+account deletion scope, and makes no unsupported promise about automatic
+server-log or backup retention. HOME and GitOps follow-ups are recorded in
+`vitya-soft/HOME/docs/operations/app-store-readiness-2026-10-15.md`.
