@@ -47,3 +47,15 @@ The 2026-10-15 policy names netcup (operator-confirmed), describes the actual
 account deletion scope, and makes no unsupported promise about automatic
 server-log or backup retention. HOME and GitOps follow-ups are recorded in
 `vitya-soft/HOME/docs/operations/app-store-readiness-2026-10-15.md`.
+
+## FORK and LIST App Store information pages
+
+- `/fork/` and `/list/` — product summary and marketing URL.
+- `support.html`, `privacy.html` and `terms.html` in each — the pages App Store
+  Connect links to.
+
+The texts follow `apps/web/src/lib/legal.ts` of the FORK and LIST repositories
+(English and Hungarian), with three deliberate differences: netcup is named as the
+hosting provider, no fixed backup-expiry period is promised (the GitOps runbook
+only documents manual backups), and a section covers GitHub Pages itself. When the
+product texts change, update these pages too. They share `home/info.css`.
